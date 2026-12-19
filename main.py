@@ -2,7 +2,7 @@
 
 Структура повторяет сценарий из конструктора:
   /start -> сообщение с картинкой и подписью, две кнопки:
-            РОССИЯ     -> mini app https://zaim-deneg.ru/
+            РОССИЯ     -> mini app https://finhelper.su/692017f72fbc9
             КАЗАХСТАН  -> mini app https://oformit-mikrokrediti-bistro.zaimstore.com/
   /broadcast <текст> -> рассылка по базе (только для админа).
 
@@ -55,7 +55,9 @@ _admin_raw = os.getenv("BROADCAST_ADMIN_ID", "").strip()
 BROADCAST_ADMIN_ID = int(_admin_raw) if _admin_raw.isdigit() else 0
 
 # Mini App по странам. Telegram требует HTTPS для Web App.
-SITE_RU = os.getenv("SITE_RU_URL", "https://zaim-deneg.ru/").strip()
+SITE_RU = os.getenv(
+    "SITE_RU_URL", "https://finhelper.su/692017f72fbc9"
+).strip()
 SITE_KZ = os.getenv(
     "SITE_KZ_URL",
     "https://oformit-mikrokrediti-bistro.zaimstore.com/",

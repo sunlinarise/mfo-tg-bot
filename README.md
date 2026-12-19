@@ -4,7 +4,7 @@
 картинку с текстом «Нужны деньги? Подберите предложение для своей страны…»
 и две кнопки:
 
-- **РОССИЯ** → mini app `https://zaim-deneg.ru/`
+- **РОССИЯ** → mini app `https://finhelper.su/692017f72fbc9`
 - **КАЗАХСТАН** → mini app `https://oformit-mikrokrediti-bistro.zaimstore.com/`
 
 Дожим через 10 минут пока не реализован — для него нужна база пользователей.
@@ -25,7 +25,7 @@
 | Переменная | Обязательно | Пример |
 |---|---|---|
 | `BROADCAST_ADMIN_ID` | нет* | `123456789` |
-| `SITE_RU_URL` | нет | по умолчанию `https://zaim-deneg.ru/` |
+| `SITE_RU_URL` | нет | по умолчанию `https://finhelper.su/692017f72fbc9` |
 | `SITE_KZ_URL` | нет | по умолчанию `https://oformit-mikrokrediti-bistro.zaimstore.com/` |
 | `START_TEXT` | нет | текст приветствия |
 | `START_IMAGE` | нет | `assets/start.png` |
